@@ -13,4 +13,4 @@ php artisan route:cache
 php artisan view:cache
 
 PORT_TO_USE="${PORT:-8000}"
-exec php -S 0.0.0.0:"$PORT_TO_USE" -t public
+exec php -S 0.0.0.0:"$PORT_TO_USE" -t public    
