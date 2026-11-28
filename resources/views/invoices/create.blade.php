@@ -4,7 +4,7 @@
 @section('page-subtitle', 'Generate a new invoice for an existing client.')
 
 @section('content')
-    <div class="max-w-3xl">
+    <div class="max-w-7xl">
         <div class="mb-6 flex items-center justify-between">
             <div>
                 <h1 class="text-2xl font-semibold text-[#1A1A1A] tracking-tight">New Invoice</h1>
