@@ -151,8 +151,8 @@
                             <input type="number" name="items[{{ $index }}][unit_price]"
                                 value="{{ $item['unit_price'] ?? '0.00' }}"
                                 min="0" step="0.01" required
-                                class="col-span-3 rounded-lg border border-[#D8CEBE] bg-[#FAF8F5] px-3.5 py-2 text-sm text-[#1A1A1A] focus:border-[#8B5E34] focus:outline-none price-input">
-                            <button type="button" class="col-span-2 remove-row-btn"
+                                class="col-span-2 rounded-lg border border-[#D8CEBE] bg-[#FAF8F5] px-3.5 py-2 text-sm text-[#1A1A1A] focus:border-[#8B5E34] focus:outline-none price-input">
+                            <button type="button" class="col-span-3 remove-row-btn"
                                     style="background-color: #1F2421; color: #FFFFFF; position: relative; overflow: hidden; display: inline-flex; justify-content: center; align-items: center; flex-shrink: 0; gap: 6px; padding: 10px 12px; border-radius: 8px; border: none; cursor: pointer; font-size: 13px; font-weight: 500; transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.5s ease;"
                                     onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 14px rgba(0,0,0,0.14)'; this.querySelector('.swipe-bg').style.transform='translateX(0%)';"
                                     onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 1px 2px rgba(0,0,0,0.06)'; this.querySelector('.swipe-bg').style.transform='translateX(100%)';">
@@ -230,8 +230,8 @@
                                 <input type="number" name="items[${rowIndex}][quantity]" value="1" min="0.01" step="0.01" required
                                     class="col-span-2 rounded-lg border border-[#D8CEBE] bg-[#FAF8F5] px-3.5 py-2 text-sm text-[#1A1A1A] focus:border-[#8B5E34] focus:outline-none qty-input">
                                 <input type="number" name="items[${rowIndex}][unit_price]" value="0.00" min="0" step="0.01" required
-                                    class="col-span-3 rounded-lg border border-[#D8CEBE] bg-[#FAF8F5] px-3.5 py-2 text-sm text-[#1A1A1A] focus:border-[#8B5E34] focus:outline-none price-input">
-                                <button type="button" class="col-span-2 remove-row-btn"
+                                    class="col-span-2 rounded-lg border border-[#D8CEBE] bg-[#FAF8F5] px-3.5 py-2 text-sm text-[#1A1A1A] focus:border-[#8B5E34] focus:outline-none price-input">
+                                <button type="button" class="col-span-3 remove-row-btn"
                                         style="background-color: #1F2421; color: #FFFFFF; position: relative; overflow: hidden; display: inline-flex; justify-content: center; align-items: center; flex-shrink: 0; gap: 6px; padding: 10px 12px; border-radius: 8px; border: none; cursor: pointer; font-size: 13px; font-weight: 500; transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.5s ease;"
                                         onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 14px rgba(0,0,0,0.14)'; this.querySelector('.swipe-bg').style.transform='translateX(0%)';"
                                         onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 1px 2px rgba(0,0,0,0.06)'; this.querySelector('.swipe-bg').style.transform='translateX(100%)';">
